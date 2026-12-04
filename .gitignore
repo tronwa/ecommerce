@@ -10,3 +10,6 @@ build
 # idea ignores
 .idea
 **/*.iml
+
+Lokal docker-config
+**/application-local.yaml

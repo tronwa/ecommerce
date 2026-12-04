@@ -1,0 +1,7 @@
+services:
+  pg-db:
+    image: postgres:17-alpine
+    env_file:
+      - envfiles/.db.env
+    volumes:
+      - ./db-data:/var/lib/postgresql/data/
