@@ -7,5 +7,6 @@ build
 # Ignore Kotlin plugin data
 .kotlin
 
+# idea ignores
 .idea
-
+**/*.iml
