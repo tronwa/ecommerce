@@ -13,3 +13,4 @@ build
 
 Lokal docker-config
 **/application-local.yaml
+envfiles/
